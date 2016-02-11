@@ -7,3 +7,10 @@ update the schedule, number of available rooms, and see what has been already bo
 
 ## The summary
 1. [The Domain](Domain)
+	- [Business Requirements](Domain#business-requirements)
+2. [Architecture](Architecture)
+
+
+## Observations about CQRS and Event Sourcing
+
+CQRS although simple in its definition is by no means a pattern that is very well understood. Most business applications out there in the wild do either not implement it at all or only partially follow its tenets. A lot of people also automatically associate CQRS with domain driven design (DDD) or event sourcing (ES) and other architectural patterns. But that is wrong. CQRS does not imply any of these other patterns. Yes, it’s true, CQRS can be used together with those patterns in a very straight forward way but it is not necessary.
