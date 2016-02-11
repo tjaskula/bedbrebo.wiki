@@ -6,4 +6,4 @@ bedbrebo.com allows business customers to subscribe and manage their B&B offers.
 update the schedule, number of available rooms, and see what has been already booked.
 
 ## The summary
-1. [The Domain](Domain.md)
+1. [The Domain](Domain)

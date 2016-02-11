@@ -1,6 +1,6 @@
-1. The domain
+# 1. The domain
 
-Business requirements:
+## Business requirements:
 
 * A business customer can add B&Bs offers
 * A B&B offer have a title, description, localization address, rooms, capacities and prices, schedule with availabilities of rooms
@@ -19,14 +19,16 @@ Business requirements:
 	* change dates
 	* change number of booked rooms
 	
-2. Defining the Ubiquitous language
+# 2. Defining the Ubiquitous language
 
-Speak to the business expert and listen how he talks about the domain. What verbs and nouns are used? Ask questions about the domain.
-What kind of behaviour do you see ? What are the business rules ? What are the business goals.
+Tasks: 
+- Speak to the business expert and listen how he talks about the domain. 
+- What verbs and nouns are used? Ask questions about the domain.
+- What kind of behaviour do you see ? What are the business rules ? What are the business goals.
 
-According to the requirements what are the main concept a user may identify :
+- According to the requirements what are the main concept a user may identify :
 
-* User
+```User?```
 
 
-What questions may arise ?
+- What questions may arise ?
