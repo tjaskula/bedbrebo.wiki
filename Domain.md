@@ -26,9 +26,6 @@ Tasks:
 - What verbs and nouns are used? Ask questions about the domain.
 - What kind of behaviour do you see ? What are the business rules ? What are the business goals.
 
-- According to the requirements what are the main concept a user may identify :
-
-```User?```
-
+- According to the requirements what are the main concept a user may identify : ```User?```
 
 - What questions may arise ?
