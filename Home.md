@@ -9,7 +9,10 @@ update the schedule, number of available rooms, and see what has been already bo
 1. [The Domain](Domain)
 	- [Business Requirements](Domain#business-requirements)
 2. [Architecture](Architecture)
+3. [Code](Code)
+4. [Frameworks, tools and libraries used](Frameworks)
 
+***
 
 ## Observations about CQRS and Event Sourcing
 
