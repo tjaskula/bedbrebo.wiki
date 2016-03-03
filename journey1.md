@@ -30,6 +30,10 @@ What to do if we don't want two visitors book the same room at the same time? Ho
 
 At the end the business customer may also a cancel his offer. *BookingCancelled* for the first draft will make it.
 
+This is what we got :
+
+<a href="img/IMG_1139.jpg" target="_blank"><img alt="EventStorming" src="img/IMG_1139.jpg" width=480 /></a>
+
 ### Conclusion
 
 We just scratched the surface. For the whole list of events [look here](events) and Ubiquitous Language [look here](ubiquitous).
