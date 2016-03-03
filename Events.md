@@ -3,7 +3,7 @@
 The list of events identified accross different workshop sessions.
 
 Event name | Found | BC | Crossed out
---- | --- | ---
+--- | --- | --- | ---
 CustomerSubscribed | Session 1 | Customer | -
 OfferSubmitted | Session 1 | Customer | -
 OfferPublished | Session 1 | Customer | -
