@@ -31,12 +31,12 @@ The sysem manages to not overbook the rent offers, i.e. to not allow several peo
 
 A B&B offer have a title, description, localization address, rooms, capacities and prices, schedule with availabilities of rooms  
 A business customer can at any time connect to the portal to manage his offers:
-	* change title and description
-	* publish/unpublish offer so it's visible or not on bedbredo.com website
-	* see all upcoming bookings
-	* cancel bookings
-	* display information about person that has booked a room
-	* change availabilities
+* change title and description
+* publish/unpublish offer so it's visible or not on bedbredo.com website
+* see all upcoming bookings
+* cancel bookings
+* display information about person that has booked a room
+* change availabilities
 
 ### Browsing bedbrebo.com catalog
 
