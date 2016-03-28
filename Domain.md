@@ -51,7 +51,7 @@ All published ren offers are available to bookers for booking. A booker is able 
 
 ## Bounded contexts (BC)
 
-After the [session 1](Journey1) the following bounded contexts has been found:
+After the [session 1](Session1) the following bounded contexts has been found:
 * Customer
 * Scoring
 * Payments
