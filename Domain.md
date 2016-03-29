@@ -25,7 +25,7 @@ The business customer can also add several paid options:
 * Location of sheets and pillows
 * Cleaning
 
-The sysem manages to not overbook the rent offers, i.e. to not allow several people to book for the same period of time. The booker can subscribe to the waiting list if he is interested to book for the same period of time. If aleady booked rent offer reservation was cancelled the interested booker will be invited to confirm his interest and pay.
+The sysem manages to not overbook the rent offers, i.e. to not allow several people to book for the same period of time. The Guest can subscribe to the waiting list if he is interested to book for the same period of time. If aleady booked rent offer reservation was cancelled the interested Guest will be invited to confirm his interest and pay.
 
 ### Creating a rent offer
 
@@ -40,7 +40,7 @@ A business customer can at any time connect to the portal to manage his offers:
 
 ### Browsing bedbrebo.com catalog
 
-All published ren offers are available to bookers for booking. A booker is able to:
+All published lodging offers are available to Guests for booking. A Guest is able to:
 * browse for available B&B offers according to the geographical region and availability date
 * book a room and be redirected to the payment service
 * confirmation is sent to the user whether the payment has been accepted or rejected
@@ -51,21 +51,22 @@ All published ren offers are available to bookers for booking. A booker is able 
 
 ## Bounded contexts (BC)
 
-After the [session 1](Session1) the following bounded contexts has been found:
-* Customer
+BedBreBo has the following Bounded Contexts:
+
+* Offer Managment
 * Scoring
 * Payments
-* Reservation
+* Bookings
 
-Notes: Customer BC should be named Offer Managment Bounded Context, Reservation should be named Bookings Bounded Context. The Booking BC would deal with bookings, reservation, payments and registration
+Note: The Booking BC deals with bookings, reservation, payments and registration
 
 ### Bookings Bounded Context
 
 Different scenarion has to be considered. 
 
-Scenario 1: The one we can consider here is when a booker tries to book a rent offer. The system must:
-* Check the rent offer is available for th given period of time.
+Scenario 1: The one we can consider here is when a Guest tries to book a lodging offer. The system must:
+* Check the lodging offer is available for th given period of time.
 * Record details of booking.
-* Update the booked period of time for a rent offer.
+* Update the booked period of time for a lodging offer.
 
 TODO: Update schema with different available implementations

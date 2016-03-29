@@ -2,7 +2,7 @@
 
 **The goal:** Introduce Domain Driven Desing, explore the domain using Event Storming, find Bounded Contexts, make up an Ubiquitous Language.
 
-## Session 1: Exploring the domain with Event Sourcing
+## Session 1 goal: Exploring the domain with Event Sourcing
 
 *The session was held on 2nd of March 2016. Were present Julien, Guillaume, Dragos, David, Khang, Loic, Florian, and Me (Thomas)*
 
@@ -45,4 +45,4 @@ This is what we got :
 
 We just scratched the surface. For the whole list of events [look here](Events) and Ubiquitous Language [look here](Ubiquitous).
 
-Thomas
+[@tjaskula](https://twitter.com/tjaskula)

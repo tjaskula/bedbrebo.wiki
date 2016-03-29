@@ -4,19 +4,23 @@ The list of events identified accross different workshop sessions.
 
 Event name | BC | Found | Crossed out
 --- | --- | --- | ---
-CustomerSubscribed | Customer | Session 1 | Session 1 | -
-OfferSubmitted | Customer | Session 1 | -
-OfferPublished | Customer | Session 1 | -
-~~OfferSelected~~ | Customer | Session 1 | Session 1
-~~CustomerProfiled~~ | Customer | Session 1 | Session 1
+CustomerSubscribed | Offer Managment | Session 1 | -
+OfferSubmitted | Offer Managment | Session 1 | -
+OfferPublished | Offer Managment | Session 1 | -
+OfferUnpublished | Offer Managment | Session 2 | -
+~~OfferSelected~~ | Offer Managment | Session 1 | Session 1
+~~CustomerProfiled~~ | Offer Managment | Session 1 | Session 1
 OfferScored | Scoring | Session 1 | -
 ~~CalculatedUnitPrice~~ | Scoring | Session 1 | Session 1
 PaymentFailed | Payment | Session 1 | -
 PaymentSucceeded | Payment | Session 1 | -
-OfferPaid | Reservation | Session 1 | -
-OfferBooked | Reservation | Session 1 | -
-BookingCancelled | Reservation | Session 1 | -
-~~PeriodAndOptionsSelected~~ | Reservation | Session 1 | Session 1
-~~TariffCalculated~~ | Reservation | Session 1 | Session 1
-BookingStarted | Reservation | Session 1 | -
-BookingExpired | Reservation | Session 1 | -
+OfferPaid | Bookings | Session 1 | -
+OfferBooked | Bookings | Session 1 | -
+BookingCancelled | Bookings | Session 1 | -
+~~PeriodAndOptionsSelected~~ | Bookings | Session 1 | Session 1
+~~TariffCalculated~~ | Bookings | Session 1 | Session 1
+BookingStarted | Bookings | Session 1 | -
+BookingExpired | Bookings | Session 1 | -
+BookingConfirmed | Bookings | Session 2 | -
+AvailabilityCheckSucceeded | Bookings | Session 2 | -
+AvailabilityCheckFailed | Bookings | Session 2 | -
