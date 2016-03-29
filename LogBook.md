@@ -6,4 +6,5 @@ The log book is split in several Journeys. Each journey is our quest to achieve 
 
 ### Journey 1, defining a domain
 
-1. [Session 1 8th of March 2016](Session1)
+1. [Session 1, 2nd of March 2016](Session1)
+1. [Session 2, 8th of March 2016](Session2)
