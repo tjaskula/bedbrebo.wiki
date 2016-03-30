@@ -2,7 +2,7 @@
 
 **The goal:** Introduce Domain Driven Desing, explore the domain using Event Storming, find Bounded Contexts, make up an Ubiquitous Language.
 
-## Session 2 goal: Explore Offer Managment and Reservation Bounded Contexts.
+## Session 2 goal: Explore Offer Management and Reservation Bounded Contexts.
 
 *The session was held on 8th of March 2016. Were present Guillaume, Dragos, David, Khang, Loic, Florian, and Me (Thomas)*
 
@@ -10,7 +10,7 @@ Note: This one will be tough to describe as I'm writing the log book from the se
 
 We were mainly exploring two main Bounded Contexts
 
-### Offer Managment Bounded Context
+### Offer Management Bounded Context
 
 #### User Story 1
 

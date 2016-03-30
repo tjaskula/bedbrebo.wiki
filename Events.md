@@ -4,12 +4,12 @@ The list of events identified accross different workshop sessions.
 
 Event name | BC | Found | Crossed out
 --- | --- | --- | ---
-CustomerSubscribed | Offer Managment | Session 1 | -
-OfferSubmitted | Offer Managment | Session 1 | -
-OfferPublished | Offer Managment | Session 1 | -
-OfferUnpublished | Offer Managment | Session 2 | -
-~~OfferSelected~~ | Offer Managment | Session 1 | Session 1
-~~CustomerProfiled~~ | Offer Managment | Session 1 | Session 1
+CustomerSubscribed | Offer Management | Session 1 | -
+OfferSubmitted | Offer Management | Session 1 | -
+OfferPublished | Offer Management | Session 1 | -
+OfferUnpublished | Offer Management | Session 2 | -
+~~OfferSelected~~ | Offer Management | Session 1 | Session 1
+~~CustomerProfiled~~ | Offer Management | Session 1 | Session 1
 OfferScored | Scoring | Session 1 | -
 ~~CalculatedUnitPrice~~ | Scoring | Session 1 | Session 1
 PaymentFailed | Payment | Session 1 | -
