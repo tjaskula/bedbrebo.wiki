@@ -1,0 +1,15 @@
+# Bookings Bounded Context
+
+The first exploration of the Booking Bounded Context has been made in [Session 1](Session1). However this design has several flaws. We started to model the process manager without exploring other alternatives.
+
+## Business scenario
+
+The scenario we want to consider is when a guest tries to book a lodging. The system must:
+
+* Check the availability of the lodging
+* Record the details of the booking request
+* Update the availability of the lodging
+
+The first considered scenation uses two separates aggregates:
+
+<a href="img/bookingAggregateScenario1.png" target="_blank"><img alt="Booking aggregate scenarion 1" src="img/bookingAggregateScenario1.png" width=480 /></a>

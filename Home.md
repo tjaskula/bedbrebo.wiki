@@ -8,6 +8,7 @@ bedbrebo.com allows business customers to subscribe and manage their B&B offers.
 1. [The Domain](Domain)
 	- [Business Requirements](Domain#business-requirements)
 	- [Steps to discover the domain](Discovering)
+	- [Bookings Bounded Context](BookingsBC)
 2. [Architecture](Architecture)
 3. [Code](Code)
 4. [Frameworks, tools and libraries used](Frameworks)
