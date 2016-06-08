@@ -12,6 +12,8 @@ The scenario we want to consider is when a guest tries to book a lodging. The sy
 
 > Scenarios are inspired by those from [CQRS Microsoft Journey](https://msdn.microsoft.com/en-us/library/jj591570.aspx). The problem is similar to the reservation pattern used by Microsoft team.
 
+## Considered approaches
+
 The first considered approach uses two separates aggregates:
 
 <a href="img/bookingAggregateScenario1.png" target="_blank"><img alt="Booking aggregate scenarion 1" src="img/bookingAggregateScenario1.png" width=480 /></a>
@@ -49,3 +51,14 @@ The steps from the diagram are as follows:
 4. The **ReservationProcessManager** class determines that the command should be sent to the **LodgingAvailability** aggregate with an ID of 343.
 5. The **LodgingAvailability** aggregate for ID 343 is rehydrate from the data store.
 6. The updated version of **LodgingAvailability** aggregate is persisted into the data store.
+
+## Comparaison of approaches
+
+We have to consider several factors for each approach. Thses factors are:
+* Validation od lodging availability
+* Transaction boundaries
+* Mulitple user concurrency
+
+- | Validation | Transaction | Concurrency
+--- | --- | --- | ---
+Scenario 1 | Offer Management | Session 1 | -
