@@ -55,10 +55,15 @@ The steps from the diagram are as follows:
 ## Comparaison of approaches
 
 We have to consider several factors for each approach. Thses factors are:
+
 * Validation od lodging availability
 * Transaction boundaries
 * Mulitple user concurrency
 
+
+
   Scenario | Validation | Transaction | Concurrency
 --- | --- | --- | ---
-Scenario 1 | Offer Management | Session 1 | -
+Scenario 1 | Before a guest can book a lodging the system must validate that the **Lodging** is not already booked. The validation must take place either in **BookingRequest** or **LodgingAvailability** aggregate. | Session 1 | -
+Scenario 2 | Offer Management | Session 1 | -
+Scenario 3 | Offer Management | Session 1 | -
