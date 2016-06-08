@@ -15,3 +15,8 @@ The scenario we want to consider is when a guest tries to book a lodging. The sy
 The first considered scenation uses two separates aggregates:
 
 <a href="img/bookingAggregateScenario1.png" target="_blank"><img alt="Booking aggregate scenarion 1" src="img/bookingAggregateScenario1.png" width=480 /></a>
+
+Let's describe the steps:
+
+1. The UI sends a command make a booking request on behalf of guest x for a lodging 343. The command is routed to the **BookingRequest** aggregate.
+2.  
