@@ -59,6 +59,6 @@ We have to consider several factors for each approach. Thses factors are:
 * Transaction boundaries
 * Mulitple user concurrency
 
-   | Validation | Transaction | Concurrency
+  Scenario | Validation | Transaction | Concurrency
 --- | --- | --- | ---
 Scenario 1 | Offer Management | Session 1 | -
