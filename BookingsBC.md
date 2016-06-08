@@ -19,4 +19,9 @@ The first considered scenation uses two separates aggregates:
 Let's describe the steps:
 
 1. The UI sends a command make a booking request on behalf of guest x for a lodging 343. The command is routed to the **BookingRequest** aggregate.
-2.  
+2.  The **BookingRequest** aggregate raises an event that reports than a booking request has been created. The event is routed to the **Lodging** availability aggregate.
+3. The **LodgingAvailability** aggregate for ID 343 is rehydrate from the data store.
+4. The **LodgingAvailability** aggregate updates the lodding availability status for a period of time.
+5. The updated version of **LodgingAvailability** aggregate is persisted into the data store.
+6. The new **BookingRequest** aggregate with ID 6554 is persisted into the data store.
+
