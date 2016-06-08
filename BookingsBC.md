@@ -56,9 +56,8 @@ The steps from the diagram are as follows:
 
 We have to consider several factors for each approach. Thses factors are:
 
-* Validation od lodging availability  
-* Transaction boundaries  
-* Mulitple user concurrency  
+* Validation od lodging availability
+* Transaction boundaries
 
 
   Scenario | Validation | Transaction | Concurrency
