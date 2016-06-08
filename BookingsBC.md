@@ -10,6 +10,8 @@ The scenario we want to consider is when a guest tries to book a lodging. The sy
 * Record the details of the booking request
 * Update the availability of the lodging
 
+> Scenarios are inspired by those from [CQRS Microsoft Journey](https://msdn.microsoft.com/en-us/library/jj591570.aspx). The problem is similar to the reservation pattern used by Microsoft team.
+
 The first considered scenation uses two separates aggregates:
 
 <a href="img/bookingAggregateScenario1.png" target="_blank"><img alt="Booking aggregate scenarion 1" src="img/bookingAggregateScenario1.png" width=480 /></a>
